@@ -23,6 +23,13 @@
 | [Montre connectée](https://github.com/Ayoub-coder1/montre-connectee-java) | Java, Swing | Simulation d'une montre connectée personnalisable |
 | [Drapeau anglais](https://github.com/Ayoub-coder1/drapeau-anglais-assembleur-68000) | Assembleur 68000 | Morpion 3×3 et 5×5, à deux ou contre l'ordinateur |
 
+## 🤖 Projets personnels en intelligence artificielle (Python)
+
+| Projet | Technologies | Description |
+|---|---|---|
+| [Perceptron](https://github.com/Ayoub-coder1/perceptron-python-numpy) | Python, NumPy | Neurone artificiel codé à la main : sigmoïde, log-loss, descente de gradient |
+| [k plus proches voisins](https://github.com/Ayoub-coder1/knn-k-plus-proches-voisins-python) | Python, pandas | Prédiction d'achat d'un SUV (âge, salaire) et classification d'animaux |
+
 ## 📫 Me contacter
 
 Le plus simple est de m'écrire sur [LinkedIn](https://www.linkedin.com/in/ayoub-inssi-0a283b452).
