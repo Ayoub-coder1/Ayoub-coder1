@@ -28,7 +28,7 @@
 | Projet | Technologies | Description |
 |---|---|---|
 | [Perceptron](https://github.com/Ayoub-coder1/perceptron-python-numpy) | Python, NumPy | Neurone artificiel codé à la main : sigmoïde, log-loss, descente de gradient |
-| [k plus proches voisins](https://github.com/Ayoub-coder1/knn-k-plus-proches-voisins-python) | Python, pandas | Prédiction d'achat d'un SUV (âge, salaire) et classification d'animaux |
+| [k plus proches voisins](https://github.com/Ayoub-coder1/knn-k-plus-proches-voisins-python) | Python, pandas | Prédiction d'achat d'un SUV à partir de l'âge et du salaire |
 
 ## 📫 Me contacter
 
